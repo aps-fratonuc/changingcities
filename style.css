@@ -48,6 +48,7 @@ nav a:hover{background:var(--band)}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .hero figure{margin:0}
 .hero svg{width:100%;height:auto;display:block}
+.hero figure img{width:100%;height:auto;display:block;border-radius:12px}
 .note{font-size:24px;fill:var(--red2)}
 @media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.hero figure{order:-1}}
 
