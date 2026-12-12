@@ -47,11 +47,20 @@ qs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
 
 /* passi: niente script */
 
-/* modulo di segnalazione: apre il programma di posta */
-document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
+/* modulo di segnalazione: invia con Web3Forms a info@changingcities.eu */
+const form=document.getElementById('f'),fm=document.getElementById('fm'),btn=form.querySelector('button');
+form.addEventListener('submit',async e=>{e.preventDefault();
   const c=document.getElementById('fc').value,p=document.getElementById('fp').value,m=document.getElementById('fe').value;
-  const body=encodeURIComponent(T.mailCity+': '+c+'\n\n'+p+'\n\n'+T.mailContact+': '+m);
-  document.getElementById('fm').textContent=T.opening;
-  location.href='mailto:info@changingcities.eu?subject='+encodeURIComponent(T.mailSubject+': '+c)+'&body='+body;
+  if(document.getElementById('bot').checked)return;
+  btn.disabled=true;fm.textContent=T.sending;
+  try{
+    const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+      body:JSON.stringify({access_key:'dc79bfb0-dce2-4496-8ae9-6b9a58828468',subject:T.mailSubject+': '+c,from_name:'Changing Cities',email:m,replyto:m,
+        [T.mailCity]:c,message:p,lingua:document.documentElement.lang})});
+    const j=await r.json();
+    if(!r.ok||!j.success)throw new Error(j.message||r.status);
+    fm.textContent=T.sent;form.reset();
+  }catch(err){fm.textContent=T.failed}
+  finally{btn.disabled=false}
 });
 }
