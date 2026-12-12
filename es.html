@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<!-- Changing Cities · pagina in Español. I testi si correggono qui; stile in style.css, comportamento in app.js -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Changing Cities</title>
+<meta name="claude:search" content="Web de Changing Cities, una colección de buenas prácticas urbanas de todo el mundo para ciudades más seguras y habitables para niños, personas mayores, mujeres y personas con discapacidad. Se pueden filtrar las experiencias por tema, hacer un breve test sobre la propia ciudad y cambiar de idioma. Estilo ilustrado a tinta, rojo y azul sobre blanco, como un cartel cívico.">
+<meta name="description" content="Buenas prácticas de todo el mundo para ciudades más seguras y habitables, empezando por los niños.">
+<link rel="alternate" hreflang="it" href="index.html">
+<link rel="alternate" hreflang="es" href="es.html">
+<link rel="alternate" hreflang="ca" href="ca.html">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="alternate" hreflang="fr" href="fr.html">
+<link rel="alternate" hreflang="pt" href="pt.html">
+<link rel="alternate" hreflang="de" href="de.html">
+<link rel="alternate" hreflang="nl" href="nl.html">
+<link rel="alternate" hreflang="sv" href="sv.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Inter+Tight:wght@700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+
+<header><div class="in">
+  <a class="logo" href="#top" aria-label="Changing Cities">
+    <svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><path class="k" d="M6 42V20h10v22M16 42V10h12v32M28 42V24h14v18"/><circle cx="35" cy="12" r="5" fill="var(--sun)" class="k"/><path d="M4 42h40" class="k"/><path d="M10 26h2M10 32h2M21 16h2M21 22h2M21 28h2M33 30h4" stroke="var(--red)" stroke-width="2.6" stroke-linecap="round"/></svg>
+    <span>Changing <b>Cities</b></span>
+  </a>
+  <nav aria-label="Secciones">
+    <a href="#visione">Visión</a>
+    <a href="#principi" class="opt">Principios</a>
+    <a href="#per-chi">Para quién</a>
+    <a href="#pratiche">Buenas prácticas</a>
+    <a href="#test">El test</a>
+    <a href="#partecipa" class="opt">Participa</a>
+  </nav>
+  <details class="lang"><summary aria-label="Idioma: Español">ES</summary><ul><li><a href="index.html" hreflang="it" lang="it">Italiano<small>it</small></a></li><li><a href="es.html" hreflang="es" lang="es" aria-current="page">Español<small>es</small></a></li><li><a href="ca.html" hreflang="ca" lang="ca">Català<small>ca</small></a></li><li><a href="en.html" hreflang="en" lang="en">English<small>en</small></a></li><li><a href="fr.html" hreflang="fr" lang="fr">Français<small>fr</small></a></li><li><a href="pt.html" hreflang="pt" lang="pt">Português<small>pt</small></a></li><li><a href="de.html" hreflang="de" lang="de">Deutsch<small>de</small></a></li><li><a href="nl.html" hreflang="nl" lang="nl">Nederlands<small>nl</small></a></li><li><a href="sv.html" hreflang="sv" lang="sv">Svenska<small>sv</small></a></li></ul></details>
+</div></header>
+
+<section class="band hero in" id="top">
+  <div>
+    <h1>Si cambian las ciudades, cambia la sociedad.</h1>
+    <p class="lead">Una colección de buenas prácticas de todo el mundo para ciudades más seguras y habitables. <strong>Para todas y todos, empezando por los más pequeños.</strong></p>
+    <div class="cta">
+      <a class="btn" href="#pratiche">Explora las buenas prácticas</a>
+      <a class="btn alt" href="#test">Haz el test de tu ciudad</a>
+    </div>
+  </div>
+  <figure>
+    <svg viewBox="0 0 640 470" role="img" aria-label="Dibujo a tinta de una calle llena de vida: un abuelo en un banco bajo un árbol, una niña que corre con una cometa, un niño en bicicleta sobre el paso de cebra, una persona en silla de ruedas y una señal de límite 30.">
+      <defs><filter id="sk"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter></defs>
+      <g filter="url(#sk)">
+        <g fill="none" stroke="var(--faint)" stroke-width="2.2" stroke-linecap="round">
+          <path d="M150 330V150h86v180M236 330V96h76v234M420 330V128h74v202M494 330V178h118v152"/>
+          <path d="M168 176h14M200 176h14M168 210h14M200 210h14M168 244h14M200 244h14M254 124h14M282 124h14M254 160h14M282 160h14M254 196h14M282 196h14M254 232h14M282 232h14M438 156h14M466 156h14M438 192h14M466 192h14M438 228h14M466 228h14M514 206h16M550 206h16M586 206h12M514 244h16M550 244h16"/>
+        </g>
+        <circle cx="560" cy="70" r="30" fill="var(--sun)" class="k"/>
+        <path class="k" d="M560 22v-10M600 40l8-7M612 72h11M520 40l-8-7"/>
+        <path class="k" d="M10 330h620"/>
+        <path d="M10 352h620v110H10z" fill="var(--band)" stroke="none"/>
+        <path class="k" d="M10 352h620"/>
+        <g fill="var(--bg)" class="k"><rect x="180" y="368" width="24" height="84" rx="2"/><rect x="222" y="368" width="24" height="84" rx="2"/><rect x="264" y="368" width="24" height="84" rx="2"/><rect x="306" y="368" width="24" height="84" rx="2"/><rect x="348" y="368" width="24" height="84" rx="2"/></g>
+        <path class="k" d="M72 330c3-30-3-56 4-90M92 330c-3-30 4-58-4-90M80 270l-18-16M86 262l16-14"/>
+        <path d="M24 236c-22-14-8-56 24-50 2-36 64-42 72-6 34-6 46 38 20 56-6 26-46 30-60 14-16 14-50 8-56-14z" fill="var(--leaf)" class="k"/>
+        <path class="k" d="M94 300h96M100 300v30M184 300v30M96 284h92"/>
+        <circle cx="140" cy="236" r="15" fill="var(--bg)" class="k"/>
+        <path class="k" d="M130 244c4 10 16 10 20 0M134 232h2M144 232h2M128 226c4-6 20-6 24 0"/>
+        <path d="M126 254c-6 14-6 30-4 46h36c2-16 0-32-6-46z" fill="var(--blue)" class="k"/>
+        <path class="k" d="M126 296l-14 2v32M154 296l18 6v28M152 262l26 18M178 280l4 50"/>
+        <path d="M388 60l30 30-30 40-30-40z" fill="var(--red)" class="k"/>
+        <path class="k" d="M388 60v70M358 90h60"/>
+        <path class="k" d="M388 130c-8 14 10 18 0 30s10 18 2 30"/>
+        <path d="M384 148l-8-4 0 9zM392 176l-9-3 1 9z" fill="var(--sun)" class="k"/>
+        <path class="k" d="M388 130C360 170 340 200 336 224" stroke-dasharray="1 6"/>
+        <circle cx="320" cy="236" r="15" fill="var(--bg)" class="k"/>
+        <path class="k" d="M306 228c-12-6-14 6-22 2M334 228c12-8 16 4 22-2M314 238c4 6 10 6 14 0"/>
+        <path d="M312 254l-16 46h52l-18-46z" fill="var(--red)" class="k"/>
+        <path class="k" d="M328 258l10-20M312 260l-18 18M312 300l-8 30h-8M332 300l14 26h8"/>
+        <circle cx="282" cy="318" r="12" fill="var(--sun)" class="k"/>
+        <path class="k" d="M272 312c8 2 14 8 18 16"/>
+        <circle cx="238" cy="430" r="22" class="k"/><circle cx="314" cy="430" r="22" class="k"/>
+        <path class="k" d="M238 430l24-34h40l12 34M262 396l20 34h-44M298 382h12M262 396l-6-10h-10"/>
+        <circle cx="278" cy="334" r="13" fill="var(--bg)" class="k"/>
+        <path d="M270 348l-6 36h28l-2-36z" fill="var(--blue)" class="k"/>
+        <path class="k" d="M266 384l12 28 4 18M288 356l16 26M270 326c6-8 18-8 22 2"/>
+        <circle cx="490" cy="300" r="28" class="k" fill="none"/>
+        <circle cx="490" cy="300" r="4" class="k"/>
+        <circle cx="534" cy="322" r="8" class="k"/>
+        <path class="k" d="M470 250v44h48l16 20M470 250l-12-4"/>
+        <circle cx="486" cy="216" r="14" fill="var(--bg)" class="k"/>
+        <path class="k" d="M478 222c4 5 12 5 16 0M472 208c6-10 22-10 28 0"/>
+        <path d="M474 232c-4 14-4 30-2 46h34v-12l-14-34z" fill="var(--sun)" class="k"/>
+        <path class="k" d="M506 268h22v30h10M494 244l20 14"/>
+        <path class="k" d="M604 330V236"/>
+        <circle cx="604" cy="206" r="30" fill="var(--bg)" stroke="var(--red)" stroke-width="8"/>
+        <text x="604" y="217" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="30" fill="var(--line)">30</text>
+      </g>
+      <text x="420" y="60" class="note hand" text-anchor="start">¡a jugar!</text>
+      <text x="22" y="160" class="note hand">sombra</text>
+    </svg>
+  </figure>
+</section>
+
+<section class="band vis" id="visione"><div class="in">
+  <div>
+    <h2>El punto de partida: el niño como parámetro</h2>
+    <p class="quote">Una ciudad pensada para un niño que sale solo es una ciudad mejor para todos.</p>
+    <p>En 1991, en Fano (Italia), el pedagogo Francesco Tonucci pone en marcha el proyecto <em>La ciudad de los niños</em> (<em>La città dei bambini</em>). La idea es sencilla: en lugar de proyectar para el adulto varón que se mueve en coche, se toma como medida al ciudadano más pequeño. Si un niño puede ir andando al colegio, jugar en la plaza y dar su opinión al alcalde, la calle es más lenta, más segura y más viva también para las personas mayores, para quien empuja un carrito o una silla de ruedas, para quien vuelve a casa de noche.</p>
+    <p>Changing Cities parte de esta visión y la amplía: reúne experiencias de todos los continentes que, con herramientas distintas, van en la misma dirección. Para saber más sobre el proyecto original: <a href="https://www.francescotonucci.org/es">francescotonucci.org</a>.</p>
+  </div>
+  <div class="facts"><div class="fact"><strong>Autonomía</strong>Los niños que van solos al colegio vuelven a llenar las calles de miradas y de vida.</div><div class="fact"><strong>Participación</strong>El Consejo de los niños da opiniones reales sobre decisiones reales del ayuntamiento.</div><div class="fact"><strong>Juego</strong>El espacio público vuelve a ser un lugar para jugar, no solo para pasar.</div></div>
+</div></section>
+
+<section class="band in" id="principi">
+  <h2>Seis principios que se repiten en todas partes</h2>
+  <p>Ciudades muy distintas, de Bogotá a Viena, llegan a soluciones parecidas. Estos son los hilos que unen las prácticas reunidas aquí.</p>
+  <div class="pr"><div><span data-ic="sicurezza"></span><span><h3>Lentitud</h3><p>Calles a 30 km/h, cruces estrechos, prioridad para quien camina. La velocidad es el primer factor de riesgo.</p></span></div><div><span data-ic="spazio"></span><span><h3>Espacio devuelto</h3><p>Cada plaza de aparcamiento suprimida puede ser un banco, un árbol, un rincón para jugar.</p></span></div><div><span data-ic="mobilita"></span><span><h3>Proximidad</h3><p>Colegio, tiendas, zonas verdes y servicios a pocos minutos a pie o en bici.</p></span></div><div><span data-ic="partecipazione"></span><span><h3>Escucha</h3><p>Niños, mayores y vecinos diseñan juntos los espacios que usarán cada día.</p></span></div><div><span data-ic="disabilita"></span><span><h3>Accesibilidad universal</h3><p>Diseñar para quien tiene más dificultades hace la ciudad más fácil para todos.</p></span></div><div><span data-ic="clima"></span><span><h3>Verde y agua</h3><p>Árboles, sombra y suelos permeables protegen del calor y de las lluvias extremas.</p></span></div></div>
+</section>
+
+<section class="band who" id="per-chi"><div class="in">
+  <h2>Una ciudad justa para cada grupo de ciudadanos</h2>
+  <p>Cada grupo tiene necesidades concretas, pero las respuestas a menudo coinciden: una acera ancha sirve a la silla de ruedas y al cochecito, un banco más sirve al abuelo y a la niña cansada. Elige un grupo para ver las prácticas que le afectan.</p>
+  <div class="grid6" id="whoList"><button type="button" data-k="bambini"><span data-ic="bambini"></span><b>Niñas y niños</b><span>Ir solos al colegio, jugar cerca de casa, ser escuchados.</span><em>Ver las prácticas →</em></button><button type="button" data-k="anziani"><span data-ic="anziani"></span><b>Personas mayores</b><span>Bancos, cruces con tiempo suficiente, servicios cercanos, aseos públicos.</span><em>Ver las prácticas →</em></button><button type="button" data-k="donne"><span data-ic="donne"></span><b>Mujeres y chicas</b><span>Luz, visibilidad, recorridos concurridos, parques pensados también para ellas.</span><em>Ver las prácticas →</em></button><button type="button" data-k="disabilita"><span data-ic="disabilita"></span><b>Personas con discapacidad</b><span>Aceras continuas, rampas, semáforos sonoros, información clara.</span><em>Ver las prácticas →</em></button><button type="button" data-k="mobilita"><span data-ic="mobilita"></span><b>Quien camina y pedalea</b><span>Redes continuas y protegidas, no tramos sueltos de carril bici.</span><em>Ver las prácticas →</em></button><button type="button" data-k="clima"><span data-ic="clima"></span><b>Todos, con un clima que cambia</b><span>Sombra, agua, árboles: la ciudad como refugio, no como horno.</span><em>Ver las prácticas →</em></button></div>
+</div></section>
+
+<section class="band in" id="pratiche">
+  <h2>Buenas prácticas del mundo</h2>
+  <p>Experiencias reales, grandes y pequeñas, que han hecho las calles más seguras y más vivas. Filtra por tema o busca una ciudad.</p>
+  <div class="bar" role="group" aria-label="Filtrar por tema" id="chips"><button type="button" class="chip" data-k="tutti" aria-pressed="true">Todas</button><button type="button" class="chip" data-k="bambini" aria-pressed="false">Niñas y niños</button><button type="button" class="chip" data-k="anziani" aria-pressed="false">Personas mayores</button><button type="button" class="chip" data-k="donne" aria-pressed="false">Mujeres y chicas</button><button type="button" class="chip" data-k="disabilita" aria-pressed="false">Discapacidad</button><button type="button" class="chip" data-k="mobilita" aria-pressed="false">Movilidad activa</button><button type="button" class="chip" data-k="sicurezza" aria-pressed="false">Seguridad vial</button><button type="button" class="chip" data-k="spazio" aria-pressed="false">Espacio público</button><button type="button" class="chip" data-k="clima" aria-pressed="false">Clima y verde</button><button type="button" class="chip" data-k="partecipazione" aria-pressed="false">Participación</button></div>
+  <div class="bar"><label for="q" class="sr">Buscar</label><input id="q" type="search" placeholder="Busca una ciudad, un país, una idea…"></div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="cards" id="cards">
+<article class="card" data-tags="bambini partecipazione"><div class="top c0"><div><div class="city">Fano</div><div class="where">Italia · 1991</div></div><span data-ic="bambini"></span></div><div class="body"><h3>La ciudad de los niños</h3><p class="orig"><span>Nombre original:</span> La città dei bambini</p><p>Francesco Tonucci propone tomar al niño como parámetro de la ciudad. Nacen el Consejo de los niños, que asesora al alcalde, y los caminos escolares sin adultos. Hoy es una red de ciudades en Europa y América Latina.</p><div class="tags"><span>Niñas y niños</span><span>Participación</span></div><a class="src" href="https://regione.lazio.it/sites/default/files/2025-01/La%20Rete%20Regionale.pdf" target="_blank" rel="noopener">Fuente</a></div></article>
+<article class="card" data-tags="mobilita sicurezza bambini anziani"><div class="top c0"><div><div class="city">Pontevedra</div><div class="where">España · 1999</div></div><span data-ic="mobilita"></span></div><div class="body"><h3>Una ciudad que da prioridad al peatón</h3><p class="orig"><span>Nombre original:</span> Modelo Pontevedra</p><p>El casco histórico se peatonaliza y en toda la ciudad quien camina tiene prioridad, con velocidades bajas y aparcamientos desplazados a los bordes. Los accidentes graves caen claramente y el centro vuelve a llenarse de familias.</p><div class="tags"><span>Movilidad activa</span><span>Seguridad vial</span><span>Niñas y niños</span><span>Personas mayores</span></div><a class="src" href="https://ok.pontevedra.gal/en/road-safety-zero-deaths/" target="_blank" rel="noopener">Fuente</a></div></article>
+<article class="card" data-tags="spazio clima mobilita"><div class="top c0"><div><div class="city">Barcelona</div><div class="where">España · 2016</div></div><span data-ic="spazio"></span></div><div class="body"><h3>Supermanzanas y ejes verdes</h3><p class="orig"><span>Nombre original:</span> Superilles i eixos verds</p><p>Grupos de manzanas en los que el tráfico de paso se desvía al perímetro: los cruces interiores se convierten en plazas con árboles, bancos y juegos. Tras el Poblenou, el modelo se extiende al Eixample.</p><div class="tags"><span>Espacio público</span><span>Clima y verde</span><span>Movilidad activa</span></div><a class="src" href="https://www.barcelona.cat/pla-superilla-barcelona/en/green-hubs-and-squares-eixample-district" target="_blank" rel="noopener">Fuente</a></div></article>
+<article class="card" data-tags="bambini clima spazio"><div class="top c0"><div><div class="city">París</div><div class="where">Francia · 2020</div></div><span data-ic="bambini"></span></div><div class="body"><h3>Ciudad de los quince minutos, calles escolares y patios oasis</h3><p class="orig"><span>Nombre original:</span> Ville du quart d&#x27;heure · Rues aux écoles · Cours Oasis</p><p>Servicios esenciales a quince minutos a pie o en bici, según la idea del urbanista Carlos Moreno. Desde 2020 las calles frente a los colegios se cierran a los coches y se plantan árboles; ya desde 2018 los patios escolares se convierten en «oasis» verdes, abiertos al barrio el fin de semana.</p><div class="tags"><span>Niñas y niños</span><span>Clima y verde</span><span>Espacio público</span></div><a class="src" href="https://www.paris.fr/pages/57-nouvelles-rues-aux-ecoles-dans-paris-8197" target="_blank" rel="noopener">Fuente</a></div></article>
+<article class="card" data-tags="mobilita sicurezza"><div class="top c0"><div><div class="city">Gante</div><div class="where">Bélgica · 2017</div></div><span data-ic="mobilita"></span></div><div class="body"><h3>El plan de circulación</h3><p class="orig"><span>Nombre original:</span> Circulatieplan</p><p>El centro se divide en seis sectores que los coches no pueden cruzar directamente: para pasar de uno a otro hay que salir a la ronda. A pie, en bici y en tranvía, en cambio, se llega a todas partes. En el primer año el tráfico en hora punta bajó un 12% y los ciclistas aumentaron un 25%.</p><div class="tags"><span>Movilidad activa</span><span>Seguridad vial</span></div><a class="src" href="https://stad.gent/en/mobility-ghent/circulation-plan" target="_blank" rel="noopener">Fuente</a></div></article>
+<article class="card" data-tags="donne sicurezza spazio"><div class="top c0"><div><div class="city">Viena</div><div class="where">Austria · años 90</div></div><span data-ic="donne"></span></div><div class="body"><h3>Urbanismo con perspectiva de género</h3><p class="orig"><span>Nombre original:</span> Gender Mainstreaming · Frauen-Werk-Stadt</p><p>La ciudad estudia cómo mujeres y hombres usan el espacio de forma distinta. Nace el barrio Frauen-Werk-Stadt, diseñado por arquitectas; aceras más anchas, mejor iluminación y parques rediseñados para que las chicas no queden excluidas.</p><div class="tags"><span>Mujeres y chicas</span><span>Seguridad vial</span><span>Espacio público</span></div><a class="src" href="https://culture.ec.europa.eu/cultural-and-creative-sectors/architecture/living-spaces/catalogue/vienna" target="_blank" rel="noopener">Fuente</a></div></article>
+<article class="card" data-tags="donne sicurezza"><div class="top c0"><div><div class="city">Umeå</div><div class="where">Suecia · 2012</div></div><span data-ic="donne"></span></div><div class="body"><h3>El túnel pensado para sentirse seguro</h3><p class="orig"><span>Nombre original:</span> Stationstunneln «Lev!»</p><p>Dentro de la política municipal de igualdad de género, el túnel peatonal y ciclista de la estación (con la obra de vidrio «Lev!») se diseñó con más luz, esquinas redondeadas, sin pilares y con una salida a mitad, para que cualquiera pueda cruzarlo también de noche.</p><div class="tags"><span>Mujeres y chicas</span><span>Seguridad vial</span></div><a class="src" href="https://genderedlandscape.umea.se/in-english" target="_blank" rel="noopener">Fuente</a></div></article>
+<article class="card" data-tags="mobilita spazio"><div class="top c0"><div><div class="city">Copenhague</div><div class="where">Dinamarca · 1962</div></div><span data-ic="mobilita"></span></div><div class="body"><h3>La ciudad a escala humana</h3><p class="orig"><span>Nombre original:</span> Strøget · cykelstier</p><p>De la peatonalización de Strøget a una red continua de carriles bici segregados y puentes para bicicletas. Una parte muy alta de los trayectos al trabajo y al colegio se hace en bici, también en invierno.</p><div class="tags"><span>Movilidad activa</span><span>Espacio público</span></div><a class="src" href="https://globaldesigningcities.org/publication/global-street-design-guide/streets/pedestrian-priority-spaces/pedestrian-only-streets/pedestrian-streets-case-study-stroget-copenhagen/" target="_blank" rel="noopener">Fuente</a></div></article>
+<article class="card" data-tags="spazio mobilita partecipazione"><div class="top c0"><div><div class="city">Bogotá</div><div class="where">Colombia · 1974</div></div><span data-ic="spazio"></span></div><div class="body"><h3>La ciclovía de los domingos</h3><p>Cada domingo y festivo, más de cien kilómetros de calles se cierran a los coches y se abren a quien camina, pedalea, corre y baila. Una idea que han copiado muchas ciudades del mundo.</p><div class="tags"><span>Espacio público</span><span>Movilidad activa</span><span>Participación</span></div><a class="src" href="https://development.asia/case-study/car-free-days-can-give-big-cities-room-breathe" target="_blank" rel="noopener">Fuente</a></div></article>
+<article class="card" data-tags="spazio sicurezza partecipazione"><div class="top c0"><div><div class="city">Medellín</div><div class="where">Colombia · 2004</div></div><span data-ic="spazio"></span></div><div class="body"><h3>Urbanismo social</h3><p class="orig"><span>Nombre original:</span> Urbanismo social · Metrocable</p><p>Teleféricos urbanos conectan los barrios populares de las laderas con el metro; junto a las estaciones surgen parques biblioteca y espacios públicos de calidad. Las mejores obras van donde más se necesitan.</p><div class="tags"><span>Espacio público</span><span>Seguridad vial</span><span>Participación</span></div><a class="src" href="https://www.wri.org/insights/transformaciones-urbanas-en-medellin-el-metrocable-conecta-la-ciudad-de-diversas-maneras" target="_blank" rel="noopener">Fuente</a></div></article>
+<article class="card" data-tags="sicurezza"><div class="top c0"><div><div class="city">Suecia</div><div class="where">Nacional · 1997</div></div><span data-ic="sicurezza"></span></div><div class="body"><h3>Visión Cero</h3><p class="orig"><span>Nombre original:</span> Nollvisionen</p><p>El Parlamento establece que ninguna muerte en la carretera es aceptable. Las calles se diseñan contando con el error humano: rotondas, separaciones, velocidades que el cuerpo humano puede resistir.</p><div class="tags"><span>Seguridad vial</span></div><a class="src" href="https://bransch.trafikverket.se/en/startpage/operations/Operations-road/vision-zero-academy/Background-Vision-Zero/" target="_blank" rel="noopener">Fuente</a></div></article>
+<article class="card" data-tags="sicurezza bambini"><div class="top c0"><div><div class="city">Oslo y Helsinki</div><div class="where">Noruega, Finlandia · 2019</div></div><span data-ic="sicurezza"></span></div><div class="body"><h3>Un año sin peatones ni ciclistas muertos</h3><p class="orig"><span>Nombre original:</span> Nullvisjonen · Nollavisio</p><p>Tras años de límites más bajos, zonas protegidas alrededor de los colegios y espacio quitado al aparcamiento, en 2019 ninguna de las dos capitales registra peatones ni ciclistas muertos en el tráfico.</p><div class="tags"><span>Seguridad vial</span><span>Niñas y niños</span></div><a class="src" href="https://etsc.eu/zero-cyclist-and-pedestrian-deaths-in-helsinki-and-oslo-last-year/" target="_blank" rel="noopener">Fuente</a></div></article>
+<article class="card" data-tags="anziani disabilita"><div class="top c0"><div><div class="city">Singapur</div><div class="where">Singapur · 2009</div></div><span data-ic="anziani"></span></div><div class="body"><h3>Más tiempo para cruzar</h3><p class="orig"><span>Nombre original:</span> Green Man+</p><p>Las personas mayores y con discapacidad acercan su tarjeta a un lector en el semáforo y obtienen más tiempo en verde para cruzar.</p><div class="tags"><span>Personas mayores</span><span>Discapacidad</span></div><a class="src" href="https://lta.gov.sg/content/ltagov/en/getting_around/driving_in_singapore/intelligent_transport_systems/green_man.html" target="_blank" rel="noopener">Fuente</a></div></article>
+<article class="card" data-tags="anziani partecipazione"><div class="top c0"><div><div class="city">Mánchester</div><div class="where">Reino Unido · 2010</div></div><span data-ic="anziani"></span></div><div class="body"><h3>Ciudad amigable con las personas mayores</h3><p class="orig"><span>Nombre original:</span> Age-Friendly Manchester</p><p>Primera ciudad británica en la red de la Organización Mundial de la Salud: bancos, transporte y actividades se diseñan junto con los vecinos mayores.</p><div class="tags"><span>Personas mayores</span><span>Participación</span></div><a class="src" href="https://extranet.who.int/agefriendlyworld/network/manchester/" target="_blank" rel="noopener">Fuente</a></div></article>
+<article class="card" data-tags="disabilita"><div class="top c0"><div><div class="city">Ávila</div><div class="where">España · 2011</div></div><span data-ic="disabilita"></span></div><div class="body"><h3>Un casco histórico accesible</h3><p class="orig"><span>Nombre original:</span> Ávila, ciudad accesible · Access City Award</p><p>Primera ganadora del premio europeo Access City: el centro medieval, muralla incluida, se ha hecho transitable para personas con discapacidad con rampas, recorridos e información adaptada.</p><div class="tags"><span>Discapacidad</span></div><a class="src" href="https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/access-city-award-aca/access-city-award-list-winners_en" target="_blank" rel="noopener">Fuente</a></div></article>
+<article class="card" data-tags="clima spazio"><div class="top c0"><div><div class="city">Róterdam</div><div class="where">Países Bajos · 2013</div></div><span data-ic="clima"></span></div><div class="body"><h3>La plaza de agua</h3><p class="orig"><span>Nombre original:</span> Waterplein Benthemplein</p><p>Benthemplein es una plaza para el deporte y el encuentro que, cuando llueve fuerte, recoge el agua en sus pilas y la libera poco a poco.</p><div class="tags"><span>Clima y verde</span><span>Espacio público</span></div><a class="src" href="https://www.urbanisten.nl/work/benthemplein" target="_blank" rel="noopener">Fuente</a></div></article>
+<article class="card" data-tags="clima spazio"><div class="top c0"><div><div class="city">Seúl</div><div class="where">Corea del Sur · 2005</div></div><span data-ic="clima"></span></div><div class="body"><h3>El río recuperado</h3><p class="orig"><span>Nombre original:</span> 청계천 복원 · Cheonggyecheon</p><p>Se derriba una autopista elevada y el arroyo Cheonggyecheon vuelve a la luz: un parque lineal de casi seis kilómetros en el corazón de la ciudad, más fresco en verano.</p><div class="tags"><span>Clima y verde</span><span>Espacio público</span></div><a class="src" href="https://landscapeperformance.org/case-study-briefs/cheonggyecheon-stream-restoration" target="_blank" rel="noopener">Fuente</a></div></article>
+<article class="card" data-tags="spazio mobilita"><div class="top c0"><div><div class="city">Nueva York</div><div class="where">Estados Unidos · 2009</div></div><span data-ic="spazio"></span></div><div class="body"><h3>Times Square para las personas</h3><p class="orig"><span>Nombre original:</span> Green Light for Midtown · Times Square</p><p>Con pintura, maceteros y sillas plegables, el ayuntamiento prueba a cerrar al tráfico parte de Broadway. El experimento funciona y se vuelve permanente: es el emblema del urbanismo táctico.</p><div class="tags"><span>Espacio público</span><span>Movilidad activa</span></div><a class="src" href="https://www.archdaily.com/465343/nyc-s-times-square-becomes-permanently-pedestrian" target="_blank" rel="noopener">Fuente</a></div></article>
+<article class="card" data-tags="spazio partecipazione bambini"><div class="top c0"><div><div class="city">Milán</div><div class="where">Italia · 2018</div></div><span data-ic="spazio"></span></div><div class="body"><h3>Plazas abiertas</h3><p class="orig"><span>Nombre original:</span> Piazze Aperte</p><p>Cruces y ensanches se convierten en plazas con pintura de colores, bancos, mesas de ping-pong y árboles en macetas. Desde 2019 llegan las plazas frente a las escuelas y desde 2020 muchos proyectos nacen de propuestas vecinales.</p><div class="tags"><span>Espacio público</span><span>Participación</span><span>Niñas y niños</span></div><a class="src" href="https://www.comune.milano.it/en/aree-tematiche/quartieri/piano-quartieri/piazze-aperte" target="_blank" rel="noopener">Fuente</a></div></article>
+<article class="card" data-tags="sicurezza mobilita"><div class="top c0"><div><div class="city">Bolonia</div><div class="where">Italia · 2024</div></div><span data-ic="sicurezza"></span></div><div class="body"><h3>Bolonia Ciudad 30</h3><p class="orig"><span>Nombre original:</span> Bologna Città 30</p><p>Desde enero de 2024 el límite de 30 km/h cubre gran parte de las calles urbanas, con más espacio para peatones, bicicletas y calles escolares. En enero de 2026 el tribunal administrativo regional anula el plan porque los límites deben justificarse calle por calle; desde el 20 de abril de 2026 nuevas ordenanzas devuelven los 30 km/h a 258 km de calles.</p><div class="tags"><span>Seguridad vial</span><span>Movilidad activa</span></div><a class="src" href="https://www.ilpost.it/2025/01/16/calo-incidenti-bologna-citta-30/" target="_blank" rel="noopener">Fuente</a></div></article>
+<article class="card" data-tags="bambini mobilita clima"><div class="top c0"><div><div class="city">Friburgo</div><div class="where">Alemania · 1998</div></div><span data-ic="bambini"></span></div><div class="body"><h3>El barrio Vauban</h3><p class="orig"><span>Nombre original:</span> Quartier Vauban</p><p>Sobre un antiguo cuartel, a partir de 1998, nace un barrio donde muchas familias viven sin coche: las calles residenciales son espacios de juego y desde 2006 el tranvía lleva al centro.</p><div class="tags"><span>Niñas y niños</span><span>Movilidad activa</span><span>Clima y verde</span></div><a class="src" href="https://escholarship.org/uc/item/4rb1w3rf" target="_blank" rel="noopener">Fuente</a></div></article>
+  </div>
+  <div class="empty" id="empty" hidden>No se ha encontrado ninguna experiencia. Prueba con otro tema u otra palabra.</div>
+</section>
+
+<section class="band tst" id="test"><div class="in">
+  <div>
+    <h2>El test del niño: ¿lo aprueba tu ciudad?</h2>
+    <p>Ocho preguntas sobre tu barrio. Responde pensando en una niña de diez años, en 5.º de primaria, que vive allí.</p>
+    <div class="qs" id="qs"><div class="qrow"><span>Una niña de diez años puede ir sola andando al colegio.</span><div class="yn" role="group" aria-label="Respuesta"><button type="button" data-i="0" data-v="1" aria-pressed="false">Sí</button><button type="button" data-i="0" data-v="0" aria-pressed="false">No</button></div></div><div class="qrow"><span>Delante del colegio no pasan coches a la hora de entrada y salida.</span><div class="yn" role="group" aria-label="Respuesta"><button type="button" data-i="1" data-v="1" aria-pressed="false">Sí</button><button type="button" data-i="1" data-v="0" aria-pressed="false">No</button></div></div><div class="qrow"><span>En las calles del barrio el límite es de 30 km/h.</span><div class="yn" role="group" aria-label="Respuesta"><button type="button" data-i="2" data-v="1" aria-pressed="false">Sí</button><button type="button" data-i="2" data-v="0" aria-pressed="false">No</button></div></div><div class="qrow"><span>Hay un parque o una plaza para jugar a menos de cinco minutos.</span><div class="yn" role="group" aria-label="Respuesta"><button type="button" data-i="3" data-v="1" aria-pressed="false">Sí</button><button type="button" data-i="3" data-v="0" aria-pressed="false">No</button></div></div><div class="qrow"><span>Hay un banco cada pocos cientos de metros.</span><div class="yn" role="group" aria-label="Respuesta"><button type="button" data-i="4" data-v="1" aria-pressed="false">Sí</button><button type="button" data-i="4" data-v="0" aria-pressed="false">No</button></div></div><div class="qrow"><span>Las aceras son anchas y sin obstáculos para una silla de ruedas.</span><div class="yn" role="group" aria-label="Respuesta"><button type="button" data-i="5" data-v="1" aria-pressed="false">Sí</button><button type="button" data-i="5" data-v="0" aria-pressed="false">No</button></div></div><div class="qrow"><span>Las calles están iluminadas y con gente también por la noche.</span><div class="yn" role="group" aria-label="Respuesta"><button type="button" data-i="6" data-v="1" aria-pressed="false">Sí</button><button type="button" data-i="6" data-v="0" aria-pressed="false">No</button></div></div><div class="qrow"><span>Se consulta a los niños sobre las decisiones del ayuntamiento.</span><div class="yn" role="group" aria-label="Respuesta"><button type="button" data-i="7" data-v="1" aria-pressed="false">Sí</button><button type="button" data-i="7" data-v="0" aria-pressed="false">No</button></div></div></div>
+    <p class="agenote">Por qué diez años: en España pocos niños van solos al colegio antes del final de primaria, así que es una meta realista. Como comparación, en Finlandia la mayoría de los niños ya vuelve sola a casa a los ocho años.</p>
+  </div>
+  <aside class="score" aria-live="polite">
+    <div class="n" id="sc">0<small> / 8</small></div>
+    <div class="meter"><i id="mt"></i></div>
+    <h3 id="vt">Empieza a responder</h3>
+    <p id="vd">Cada «sí» es un paso hacia una ciudad en la que se puede crecer, envejecer y moverse con seguridad.</p>
+  </aside>
+</div></section>
+
+<section class="band in" id="comincia">
+  <h2>Por dónde empieza un ayuntamiento</h2>
+  <p>No hacen falta grandes obras para empezar. Casi todas las ciudades de la colección han seguido, en un orden u otro, estos pasos.</p>
+  <div class="steps"><div class="step"><span class="hand">antes de nada</span><b>Escuchar</b><p>Crear un consejo de niños y preguntar a colegios y mayores dónde la calle da miedo.</p></div><div class="step"><span class="hand">ya</span><b>Calmar el tráfico</b><p>Poner a 30 km/h las calles residenciales y estrechar los cruces peligrosos.</p></div><div class="step"><span class="hand">en un mes</span><b>Liberar los colegios</b><p>Cerrar al tráfico las calles frente a los colegios a la hora de entrada y salida.</p></div><div class="step"><span class="hand">con poco</span><b>Probar</b><p>Pintura, maceteros y bancos para probar una plaza antes de construirla.</p></div><div class="step"><span class="hand">al cabo de un año</span><b>Medir y consolidar</b><p>Contar accidentes, viandantes, niños que van solos. Después, convertir la prueba en obra.</p></div></div>
+</section>
+
+<section class="band join" id="partecipa"><div class="in">
+  <div>
+    <h2>¿Conoces una buena práctica? Cuéntanosla.</h2>
+    <p>La colección crece con lo que nos cuentan responsables municipales, docentes, urbanistas, asociaciones y vecinos. Una calle escolar en tu barrio, un consejo de chicos y chicas, una plaza recuperada: todo cuenta.</p>
+    <p>Escribe a <strong>info@changingcities.eu</strong> o usa el formulario.</p>
+  </div>
+  <form id="f">
+    <div><label for="fc">Ciudad y país</label><input id="fc" required placeholder="Por ejemplo: Zaragoza, España"></div>
+    <div><label for="fp">Qué se ha hecho</label><textarea id="fp" required placeholder="Describe la iniciativa, cuándo nació y quién la impulsó"></textarea></div>
+    <div><label for="fe">Tu correo electrónico</label><input id="fe" type="email" required></div>
+    <button class="btn" type="submit">Enviar</button>
+    <p id="fm"></p>
+  </form>
+</div></section>
+
+<footer class="band"><div class="in">
+  <div><b>Changing Cities</b> · <a href="https://www.changingcities.eu/">changingcities.eu</a><br>Buenas prácticas para ciudades seguras y habitables para todas y todos.
+    <div class="langs"><a href="index.html" lang="it">Italiano</a><a href="es.html" lang="es">Español</a><a href="ca.html" lang="ca">Català</a><a href="en.html" lang="en">English</a><a href="fr.html" lang="fr">Français</a><a href="pt.html" lang="pt">Português</a><a href="de.html" lang="de">Deutsch</a><a href="nl.html" lang="nl">Nederlands</a><a href="sv.html" lang="sv">Svenska</a></div></div>
+  <div>Inspirado en la visión de Francesco Tonucci y del proyecto <a href="https://www.francescotonucci.org/es">La ciudad de los niños</a>.<br>Proyecto independiente. Dibujos originales.</div>
+</div></footer>
+
+<script type="application/json" id="t">{"one": "1 experiencia", "many": "{n} experiencias", "verdicts": [[0, "Una ciudad para los coches", "El barrio está pensado para quien conduce. Las experiencias de arriba muestran por dónde empezar: una calle escolar es el primer paso más sencillo."], [3, "Una ciudad a medio camino", "Hay buenas bases, pero muchos ciudadanos se quedan fuera. Calmar el tráfico y escuchar a los niños marcaría la diferencia."], [6, "Una ciudad casi a la medida de los niños", "Tu barrio va por buen camino. Cuéntanos qué funciona: puede convertirse en una buena práctica para otros."], [8, "Una ciudad de los niños", "Enhorabuena: aquí se puede crecer y envejecer con seguridad. ¡Cuéntanos tu experiencia!"]], "opening": "Se está abriendo tu programa de correo. Si no se abre, escribe a info@changingcities.eu.", "mailSubject": "Buena práctica", "mailCity": "Ciudad", "mailContact": "Contacto"}</script>
+<script src="app.js?v=3"></script>
+</body>
+</html>
