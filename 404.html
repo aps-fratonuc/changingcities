@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<!-- Changing Cities · pagina 404 (indirizzo non trovato), multilingue. Percorsi assoluti perché può essere servita a qualunque profondità. -->
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pagina non trovata · Changing Cities</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css?v=5">
+<script>
+/* Vecchi indirizzi del sito precedente (/es/..., /en/blog/...): porta alla home nella stessa lingua. */
+(function(){var m=location.pathname.match(/^\/(es|ca|en|fr|pt|de|nl|sv)(\/|$)/);if(m)location.replace('/'+m[1]+'.html');})();
+</script>
+<style>
+.nf{max-width:760px;margin:0 auto;text-align:center}
+.nf h1{font-size:clamp(30px,4vw,44px);text-transform:uppercase}
+.nf .big{font:700 clamp(80px,14vw,140px)/1 var(--slab);color:var(--blue);margin:0 0 12px}
+.nf ul{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;text-align:left}
+.nf li a{display:block;border:1px solid var(--line);padding:12px 16px;text-decoration:none;color:var(--ink);font-weight:500}
+.nf li a:hover{border-color:var(--blue);color:var(--blue)}
+.nf li b{display:block;font-family:var(--slab);text-transform:uppercase;letter-spacing:.04em;font-size:14px}
+.nf li span{font-size:13px;color:var(--soft)}
+</style>
+</head>
+<body>
+<header><div class="in top">
+  <a class="logo" href="/" aria-label="Changing Cities">
+    <svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><path class="k" d="M6 42V20h10v22M16 42V10h12v32M28 42V24h14v18"/><circle cx="35" cy="12" r="5" fill="var(--sun)" class="k"/><path d="M4 42h40" class="k"/><path d="M10 26h2M10 32h2M21 16h2M21 22h2M21 28h2M33 30h4" stroke="var(--red)" stroke-width="2.6" stroke-linecap="round"/></svg>
+    <span>Changing <b>Cities</b></span>
+  </a>
+</div></header>
+
+<main class="band"><div class="nf">
+  <p class="big" aria-hidden="true">404</p>
+  <h1>Pagina non trovata</h1>
+  <p style="margin-inline:auto;color:var(--soft)">Questa pagina non esiste più: il sito è stato rinnovato. Scegli la tua lingua per tornare alla raccolta di buone pratiche.</p>
+  <ul>
+    <li><a href="/" lang="it" hreflang="it"><b>Italiano</b><span>Pagina non trovata</span></a></li>
+    <li><a href="/es.html" lang="es" hreflang="es"><b>Español</b><span>Página no encontrada</span></a></li>
+    <li><a href="/ca.html" lang="ca" hreflang="ca"><b>Català</b><span>Pàgina no trobada</span></a></li>
+    <li><a href="/en.html" lang="en" hreflang="en"><b>English</b><span>Page not found</span></a></li>
+    <li><a href="/fr.html" lang="fr" hreflang="fr"><b>Français</b><span>Page introuvable</span></a></li>
+    <li><a href="/pt.html" lang="pt" hreflang="pt"><b>Português</b><span>Página não encontrada</span></a></li>
+    <li><a href="/de.html" lang="de" hreflang="de"><b>Deutsch</b><span>Seite nicht gefunden</span></a></li>
+    <li><a href="/nl.html" lang="nl" hreflang="nl"><b>Nederlands</b><span>Pagina niet gevonden</span></a></li>
+    <li><a href="/sv.html" lang="sv" hreflang="sv"><b>Svenska</b><span>Sidan hittades inte</span></a></li>
+  </ul>
+</div></main>
+
+<footer class="band"><div class="in">
+  <div><b>Changing Cities</b> · <a href="https://changingcities.eu/">changingcities.eu</a></div>
+</div></footer>
+</body>
+</html>
